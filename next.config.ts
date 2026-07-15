@@ -1,7 +1,10 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  output: "export",
+  basePath: process.env.GITHUB_ACTIONS ? "/zhenai-aigc-portfolio" : "",
+  assetPrefix: process.env.GITHUB_ACTIONS ? "/zhenai-aigc-portfolio/" : "",
+  images: { unoptimized: true },
 };
 
 export default nextConfig;

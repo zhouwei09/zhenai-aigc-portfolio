@@ -25,7 +25,7 @@ const works = files.map((file, index) => {
     file,
     category: category.id,
     label: category.label,
-    src: `/works/${category.id}/${file}_integrated.webp`,
+    src: `works/${category.id}/${file}_integrated.webp`,
   };
 });
 
