@@ -64,9 +64,14 @@ export default function Home() {
           <div className="hero-actions"><a className="primary" href="#case">查看完整案例</a><a href="#video">视频作品预留区 ↘</a></div>
         </div>
         <div className="hero-visual">
-          <img src="hero-no-text.webp" alt="上海清晨，两位都市青年在街口相向而行" />
+          <img src="hero-no-text.webp" alt="冬日清晨，两位都市青年在公交站自然相遇" />
           <span className="frame-note top">SELECTED WORK · 01</span>
           <span className="frame-note bottom">21:9 OUTDOOR CAMPAIGN</span>
+        </div>
+        <div className="hero-context" aria-label="项目概要">
+          <div><small>PROJECT</small><b>珍爱网品牌海报</b></div>
+          <div><small>ROLE</small><b>策略 · 视觉 · AIGC</b></div>
+          <div><small>DELIVERABLE</small><b>5 系列 / 50 张</b></div>
         </div>
       </header>
 
