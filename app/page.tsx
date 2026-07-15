@@ -64,7 +64,7 @@ export default function Home() {
           <div className="hero-actions"><a className="primary" href="#case">查看完整案例</a><a href="#video">视频作品预留区 ↘</a></div>
         </div>
         <div className="hero-visual">
-          <img src={works[0].src} alt="珍爱网城市纪实海报" />
+          <img src="hero-no-text.webp" alt="上海清晨，两位都市青年在街口相向而行" />
           <span className="frame-note top">SELECTED WORK · 01</span>
           <span className="frame-note bottom">21:9 OUTDOOR CAMPAIGN</span>
         </div>
