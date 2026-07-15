@@ -2,4 +2,4 @@
 2:I[91773,["/zhenai-aigc-portfolio/_next/static/chunks/011b1q9r0248d.js"],"default"]
 3:I[91022,["/zhenai-aigc-portfolio/_next/static/chunks/011b1q9r0248d.js"],"default"]
 4:[]
-0:{"rsc":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"isPartial":false,"staleTime":300,"varyParams":"$W4","buildId":"8JvnAHHghtNniiCG3uyJi"}
+0:{"rsc":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"isPartial":false,"staleTime":300,"varyParams":"$W4","buildId":"gB-rCYhNKR_ByeZYIQ5Jq"}
